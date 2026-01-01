@@ -11,7 +11,7 @@ pitch: OWASP Barbarus is a secure authentication layer for web applications usin
 
 OWASP Barbarus is a secure login authentication solution for Web Applications that offers a secure authentication mechanism through a smartphone.
 
-Barbarus is a project of the Open Web Application Security Project Foundation.
+Barbarus is a project of the Open Worldwide Application Security Project Foundation.
 
 The project was registered as OWASP Project since March 2013. The project cannot progress due to the unmaturity of many technologies and specifications such as the WebSockets, Server Sent Events, …​
 
